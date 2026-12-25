@@ -1,7 +1,11 @@
 <!-- Header Banner -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF5F6D,35:845EC2,70:4F46E5,100:00C9A7&height=230&section=header&text=Hi%2C%20I%27m%20Sneannn!&fontSize=56&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=code%20code%20code%20%E2%9C%A8%20Building%20AI%20%26%20Full-Stack%20Software&descAlignY=62&descSize=20" width="100%" alt="Sneannn header banner" />
+  <a href="https://github.com/snesasa">
+    <img src="./assets/header-banner.jpg" width="100%" alt="Sneannn — code code code • AI & Full-Stack Developer" />
+  </a>
 </div>
+
+<br />
 
 <!-- Animated Typing Tagline -->
 <div align="center">
